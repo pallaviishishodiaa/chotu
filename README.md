@@ -1,2 +1,2 @@
 # chotu
-CHOTU — Big life. Little helper.
+CHOTU - Big life. Little helper.
