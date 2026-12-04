@@ -1,0 +1,1 @@
+{"name": "CHOTU \u2014 Big life. Little helper.", "short_name": "CHOTU", "start_url": "./", "scope": "./", "display": "standalone", "background_color": "#FFF3DF", "theme_color": "#D90820", "icons": [{"src": "icon-192.png", "sizes": "192x192", "type": "image/png"}, {"src": "icon-512.png", "sizes": "512x512", "type": "image/png"}]}
